@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero {
+    background-color: #dceafa;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #12345a;
+}
+
+h2 {
+    color: #0878c9;
+}
+
+.services {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.service {
+    display: inline-block;
+    background-color: white;
+    width: 25%;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.service h3 {
+    color: #0878c9;
+}
+
+.content {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.content img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.button,
+button {
+    background-color: #0878c9;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #12345a;
+}
+
+form {
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 15px;
+    }
+
+    .service {
+        display: block;
+        width: auto;
+        margin: 15px 0;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .content img {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 94%;
+    }
+}
+
+@media (min-width: 1200px) {
+
+    main {
+        width: 85%;
+    }
+
+    .service {
+        width: 25%;
+    }
+}
