@@ -1,19 +1,31 @@
-let form = document.getElementById("contactForm");
+document.addEventListener("DOMContentLoaded", function() {
 
-if (form) {
+    let form = document.getElementById("contactForm");
 
-    form.addEventListener("submit", function(event) {
+    if (form) {
 
-        event.preventDefault();
+        form.addEventListener("submit", function(event) {
 
-        let name = document.getElementById("name").value;
+            event.preventDefault();
 
-        let result = document.getElementById("result");
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let subject = document.getElementById("subject").value.trim();
+            let message = document.getElementById("message").value.trim();
 
-        result.textContent = "Thank you " + name + "! Your message was received.";
+            let result = document.getElementById("result");
 
-        form.reset();
+            if (!name  !email  !subject || !message) {
+                result.textContent = "Please fill in all fields.";
+                return;
+            }
 
-    });
+            result.textContent = "Thank you " + name + "! Your message was received.";
 
-}
+            form.reset();
+
+        });
+
+    }
+
+});
